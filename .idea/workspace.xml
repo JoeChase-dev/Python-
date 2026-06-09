@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="7eba2ee0-d4cd-4bd0-80b9-88ba167b2566" name="更改" comment="初次提交">
-      <change afterPath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/TEST1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/TEST2.py" afterDir="false" />
+    <list default="true" id="7eba2ee0-d4cd-4bd0-80b9-88ba167b2566" name="更改" comment="TCP编程学习">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/11_UDP编程4_多线程结合自由通信.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/11_UDP编程4_多线程结合自由通信.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/12_TCP编程1_服务器端简化代码.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/12_TCP编程1_服务器端简化代码.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/13_TCP编程2_客户端简化代码.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/13_TCP编程2_客户端简化代码.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/14_TCP编程3_服务端和客户端持续通信.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/14_TCP编程3_服务端和客户端持续通信.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/15_TCP编程4_结合多线程实现自由通信.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/02_Network_communication/15_TCP编程4_结合多线程实现自由通信.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,25 +46,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.TEST (1).executor": "Run",
-    "Python.TEST.executor": "Run",
-    "Python.TEST1 (1).executor": "Run",
-    "Python.TEST2 (1).executor": "Run",
-    "Python.TEST2.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "D:/Desktop/Python全栈开发",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.TEST (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.TEST.executor&quot;: &quot;Run&quot;,
+    &quot;Python.TEST1 (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.TEST2 (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.TEST2.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Desktop/Python全栈开发&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Python.TEST2 (1)">
     <configuration name="TEST" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Python全栈开发" />
@@ -238,7 +231,8 @@
       <workItem from="1780817533748" duration="3742000" />
       <workItem from="1780826179384" duration="1495000" />
       <workItem from="1780827719550" duration="4107000" />
-      <workItem from="1780909809455" duration="4355000" />
+      <workItem from="1780909809455" duration="5857000" />
+      <workItem from="1780973375170" duration="1603000" />
     </task>
     <task id="LOCAL-00001" summary="初次提交">
       <option name="closed" value="true" />
@@ -248,7 +242,15 @@
       <option name="project" value="LOCAL" />
       <updated>1780841377529</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="TCP编程学习">
+      <option name="closed" value="true" />
+      <created>1780915798343</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1780915798343</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -273,7 +275,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="初次提交" />
-    <option name="LAST_COMMIT_MESSAGE" value="初次提交" />
+    <MESSAGE value="TCP编程学习" />
+    <option name="LAST_COMMIT_MESSAGE" value="TCP编程学习" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Python$TEST.coverage" NAME="TEST 覆盖结果" MODIFIED="1780566986896" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/01_Concurrent_programming" />
