@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="7eba2ee0-d4cd-4bd0-80b9-88ba167b2566" name="更改" comment="TCP编程学习">
+    <list default="true" id="7eba2ee0-d4cd-4bd0-80b9-88ba167b2566" name="更改" comment="高级特性学习">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/01_函数式编程整体介绍.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/01_函数式编程整体介绍.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/02_高阶函数和闭包分析_可变参数的传递处理.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/02_高阶函数和闭包分析_可变参数的传递处理.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/09_map函数的使用.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/09_map函数的使用.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/10_reduce函数的使用.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/10_reduce函数的使用.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/11_filter函数的使用.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/11_filter函数的使用.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/12_sorted排序和自定义对象的排序.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/01_函数式编程核心_高级函数_闭包/12_sorted排序和自定义对象的排序.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/03_生成器_迭代器_动态性/01_生成器的核心概念_生成器推导式回顾.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/03_生成器_迭代器_动态性/01_生成器的核心概念_生成器推导式回顾.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/03_生成器_迭代器_动态性/02_生成器函数_yield的用法.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/05_Functional_Programming&amp;Core_Features/03_生成器_迭代器_动态性/02_生成器函数_yield的用法.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -232,7 +240,9 @@
       <workItem from="1780826179384" duration="1495000" />
       <workItem from="1780827719550" duration="4107000" />
       <workItem from="1780909809455" duration="5857000" />
-      <workItem from="1780973375170" duration="1603000" />
+      <workItem from="1780973375170" duration="1729000" />
+      <workItem from="1781000523649" duration="5000" />
+      <workItem from="1781076866485" duration="5332000" />
     </task>
     <task id="LOCAL-00001" summary="初次提交">
       <option name="closed" value="true" />
@@ -250,7 +260,23 @@
       <option name="project" value="LOCAL" />
       <updated>1780915798343</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="高级特性学习">
+      <option name="closed" value="true" />
+      <created>1780975101996</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1780975101996</updated>
+    </task>
+    <task id="LOCAL-00004" summary="高级特性学习">
+      <option name="closed" value="true" />
+      <created>1780975109041</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1780975109041</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -276,7 +302,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="初次提交" />
     <MESSAGE value="TCP编程学习" />
-    <option name="LAST_COMMIT_MESSAGE" value="TCP编程学习" />
+    <MESSAGE value="高级特性学习" />
+    <option name="LAST_COMMIT_MESSAGE" value="高级特性学习" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Python$TEST.coverage" NAME="TEST 覆盖结果" MODIFIED="1780566986896" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/04_Python_Networking&amp;Concurrent_Programming/01_Concurrent_programming" />
